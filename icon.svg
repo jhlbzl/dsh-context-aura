@@ -1,0 +1,31 @@
+<svg width="36" height="36" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Context Aura">
+  <defs>
+    <linearGradient id="aura-accent" x1="7" y1="10" x2="29" y2="27" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#B9475B"/>
+      <stop offset="0.52" stop-color="#D75155"/>
+      <stop offset="1" stop-color="#E28A66"/>
+    </linearGradient>
+    <linearGradient id="aura-soft" x1="10" y1="12" x2="26" y2="25" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F2B4A6" stop-opacity="0.78"/>
+      <stop offset="1" stop-color="#D75155" stop-opacity="0.32"/>
+    </linearGradient>
+    <clipPath id="aura-composer-clip">
+      <rect x="5.5" y="10" width="25" height="17" rx="8.5"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#aura-composer-clip)">
+    <path d="M4.5 10C8.3 13.1 11.1 11.2 14.3 13.1C18.2 15.4 21.1 11.1 25.1 12.7C28.3 14 30.3 12.2 32 10V7H4.5V10Z" fill="url(#aura-accent)" fill-opacity="0.5"/>
+    <path d="M4 27C8.2 23.6 11.7 25.8 15.2 23.7C19.1 21.4 22.4 25.9 26.1 24.3C29 23 31.1 24.6 32.6 26.2V29H4V27Z" fill="url(#aura-accent)" fill-opacity="0.46"/>
+    <path d="M5 15.5C8.1 14.3 9.4 17.1 11.3 18.1C13.1 19 14.3 17.9 15.4 16.6V9.5H5V15.5Z" fill="url(#aura-soft)"/>
+    <path d="M30.8 15C27.7 14.1 26.4 17.2 24.3 18.2C22.5 19.1 21.1 17.8 20.1 16.4V9.5H30.8V15Z" fill="url(#aura-soft)" fill-opacity="0.85"/>
+    <path d="M6 22.7C9.1 23.7 10.4 20.6 12.4 19.7C14.2 18.8 15.5 20.1 16.5 21.4V28H6V22.7Z" fill="url(#aura-soft)" fill-opacity="0.75"/>
+    <path d="M30 22.4C27 23.6 25.6 20.3 23.6 19.5C21.8 18.8 20.5 20.2 19.4 21.6V28H30V22.4Z" fill="url(#aura-accent)" fill-opacity="0.36"/>
+    <circle cx="12.3" cy="15.8" r="0.9" fill="#FFF5F0" fill-opacity="0.65"/>
+    <circle cx="24.1" cy="14.9" r="0.65" fill="#FFF5F0" fill-opacity="0.55"/>
+    <circle cx="21.5" cy="23.7" r="0.72" fill="#FFF5F0" fill-opacity="0.56"/>
+    <circle cx="10.4" cy="23.1" r="0.55" fill="#FFF5F0" fill-opacity="0.5"/>
+  </g>
+  <rect x="5.5" y="10" width="25" height="17" rx="8.5" stroke="#B8C3D8" stroke-width="1.35"/>
+  <path d="M12 22.25H16.5" stroke="#B8C3D8" stroke-width="1.25" stroke-linecap="round" stroke-opacity="0.8"/>
+  <circle cx="25.1" cy="22.25" r="1.55" fill="#B8C3D8" fill-opacity="0.88"/>
+</svg>

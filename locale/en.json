@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Context Aura",
+    "description": "Draws a live, data-driven aura around the chat composer from real context occupancy. Choose ink, crystal, gravity or tide, its color and intensity under Plugins → Context Aura. The effect sits behind native input, never intercepts events, and never reads conversation text or sends data anywhere."
+  }
+}

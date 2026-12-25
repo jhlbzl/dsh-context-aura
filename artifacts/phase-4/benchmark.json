@@ -1,0 +1,165 @@
+{
+  "measuredAt": "2026-12-24T10:17:04.658Z",
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36",
+  "devicePixelRatio": 2,
+  "baselineDisabled": {
+    "width": 680,
+    "height": 122,
+    "dpr": 2,
+    "avgDrawMs": 0,
+    "p95DrawMs": 0,
+    "maxDrawMs": 0,
+    "estimatedMaxFps": 240,
+    "primitiveCount": 33944,
+    "cacheRebuilds": 0
+  },
+  "themes": {
+    "ink": {
+      "standardLow": {
+        "width": 680,
+        "height": 122,
+        "dpr": 2,
+        "avgDrawMs": 0.265,
+        "p95DrawMs": 1.6,
+        "maxDrawMs": 1.6,
+        "estimatedMaxFps": 240,
+        "primitiveCount": 33944,
+        "cacheRebuilds": 0
+      },
+      "standardHigh": {
+        "width": 680,
+        "height": 122,
+        "dpr": 2,
+        "avgDrawMs": 2.057,
+        "p95DrawMs": 3.1,
+        "maxDrawMs": 4.2,
+        "estimatedMaxFps": 240,
+        "primitiveCount": 33948,
+        "cacheRebuilds": 0
+      },
+      "expandedHigh": {
+        "width": 680,
+        "height": 224,
+        "dpr": 2,
+        "avgDrawMs": 0.255,
+        "p95DrawMs": 2.5,
+        "maxDrawMs": 2.5,
+        "estimatedMaxFps": 240,
+        "primitiveCount": 34104,
+        "cacheRebuilds": 0
+      },
+      "idleDrawsWithAmbientOff": 0
+    },
+    "crystal": {
+      "standardLow": {
+        "width": 680,
+        "height": 122,
+        "dpr": 2,
+        "avgDrawMs": 0.535,
+        "p95DrawMs": 1.2,
+        "maxDrawMs": 1.2,
+        "estimatedMaxFps": 240,
+        "primitiveCount": 97,
+        "cacheRebuilds": 0
+      },
+      "standardHigh": {
+        "width": 680,
+        "height": 122,
+        "dpr": 2,
+        "avgDrawMs": 1.247,
+        "p95DrawMs": 2.7,
+        "maxDrawMs": 2.9,
+        "estimatedMaxFps": 240,
+        "primitiveCount": 103,
+        "cacheRebuilds": 0
+      },
+      "expandedHigh": {
+        "width": 680,
+        "height": 224,
+        "dpr": 2,
+        "avgDrawMs": 2.86,
+        "p95DrawMs": 3.1,
+        "maxDrawMs": 3.1,
+        "estimatedMaxFps": 240,
+        "primitiveCount": 811,
+        "cacheRebuilds": 0
+      },
+      "idleDrawsWithAmbientOff": 0
+    },
+    "gravity": {
+      "standardLow": {
+        "width": 680,
+        "height": 122,
+        "dpr": 2,
+        "avgDrawMs": 0.44,
+        "p95DrawMs": 0.6,
+        "maxDrawMs": 0.6,
+        "estimatedMaxFps": 240,
+        "primitiveCount": 25,
+        "cacheRebuilds": 0
+      },
+      "standardHigh": {
+        "width": 680,
+        "height": 122,
+        "dpr": 2,
+        "avgDrawMs": 0.69,
+        "p95DrawMs": 1.2,
+        "maxDrawMs": 1.5,
+        "estimatedMaxFps": 240,
+        "primitiveCount": 31,
+        "cacheRebuilds": 0
+      },
+      "expandedHigh": {
+        "width": 680,
+        "height": 224,
+        "dpr": 2,
+        "avgDrawMs": 1.225,
+        "p95DrawMs": 1.5,
+        "maxDrawMs": 1.5,
+        "estimatedMaxFps": 240,
+        "primitiveCount": 192,
+        "cacheRebuilds": 0
+      },
+      "idleDrawsWithAmbientOff": 0
+    },
+    "tide": {
+      "standardLow": {
+        "width": 680,
+        "height": 122,
+        "dpr": 2,
+        "avgDrawMs": 0.52,
+        "p95DrawMs": 0.6,
+        "maxDrawMs": 0.6,
+        "estimatedMaxFps": 240,
+        "primitiveCount": 10,
+        "cacheRebuilds": 0
+      },
+      "standardHigh": {
+        "width": 680,
+        "height": 122,
+        "dpr": 2,
+        "avgDrawMs": 0.533,
+        "p95DrawMs": 0.6,
+        "maxDrawMs": 0.7,
+        "estimatedMaxFps": 240,
+        "primitiveCount": 10,
+        "cacheRebuilds": 0
+      },
+      "expandedHigh": {
+        "width": 680,
+        "height": 224,
+        "dpr": 2,
+        "avgDrawMs": 0.555,
+        "p95DrawMs": 0.7,
+        "maxDrawMs": 0.7,
+        "estimatedMaxFps": 240,
+        "primitiveCount": 10,
+        "cacheRebuilds": 0
+      },
+      "idleDrawsWithAmbientOff": 0
+    }
+  },
+  "themeSwitch50xMs": 128.3,
+  "settingsToggle10xMs": 194,
+  "jsHeapUsedMB": 7.57
+}
