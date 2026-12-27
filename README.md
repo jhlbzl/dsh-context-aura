@@ -55,7 +55,7 @@ dsh plugin --profile desktop add dsh-context-aura
 ### 方式二：从源码克隆并在本地链接安装
 
 ```bash
-git clone https://github.com/lianmengmu697-source/dsh-context-aura.git
+git clone https://github.com/jhlbzl/dsh-context-aura.git
 cd dsh-context-aura
 npm install
 npm run build

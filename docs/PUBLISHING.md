@@ -28,7 +28,7 @@
 # git checkout --orphan main
 # git commit -m "feat: initial open-source release v0.4.0"
 
-git remote add origin https://github.com/lianmengmu697-source/dsh-context-aura.git
+git remote add origin https://github.com/jhlbzl/dsh-context-aura.git
 git branch -M main
 git push -u origin main
 
@@ -74,7 +74,7 @@ DSH 客户端「插件 → 发现」页面通过 **JSON / Git 插件市场索引
 - **包名**：`dsh-context-aura`
 - **中文名称**：上下文光晕
 - **英文名称**：Context Aura
-- **仓库地址**：`https://github.com/lianmengmu697-source/dsh-context-aura`
+- **仓库地址**：`https://github.com/jhlbzl/dsh-context-aura`
 - **图标路径**：`icon.svg`
 - **详情文档**：`README.md`（中文）/ `README_EN.md`（英文）
 - **兼容 DSH 版本**：`>=0.3.0-rc.2`（已实测 `0.3.0-rc.5` / Desktop `44.11.5`）

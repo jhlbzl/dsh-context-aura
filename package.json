@@ -2,15 +2,15 @@
   "name": "dsh-context-aura",
   "version": "0.4.0",
   "description": "A data-driven context aura for the DeepSeek Harness chat composer.",
-  "author": "lianmengmu697-source",
+  "author": "jhlbzl",
   "license": "MIT",
-  "homepage": "https://github.com/lianmengmu697-source/dsh-context-aura#readme",
+  "homepage": "https://github.com/jhlbzl/dsh-context-aura#readme",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/lianmengmu697-source/dsh-context-aura.git"
+    "url": "git+https://github.com/jhlbzl/dsh-context-aura.git"
   },
   "bugs": {
-    "url": "https://github.com/lianmengmu697-source/dsh-context-aura/issues"
+    "url": "https://github.com/jhlbzl/dsh-context-aura/issues"
   },
   "keywords": [
     "deepseek-harness",

@@ -38,7 +38,7 @@ Requires DeepSeek Harness `>= 0.3.0-rc.2` (verified on Windows Desktop `44.11.5`
 dsh plugin --profile desktop add dsh-context-aura
 
 # Or build locally from source:
-git clone https://github.com/lianmengmu697-source/dsh-context-aura.git
+git clone https://github.com/jhlbzl/dsh-context-aura.git
 cd dsh-context-aura
 npm install
 npm run build
