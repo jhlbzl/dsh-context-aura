@@ -119,6 +119,10 @@ npm run verify      # 一次性运行 typecheck + test + build + lab:build
 - [开源发布与 DSH 插件市场上架指南](./docs/PUBLISHING.md)
 - [开发日志](./docs/development-log.md)
 
+## 收录声明
+
+本项目授权 [DSH Plugin](https://dsh-plugin.org/) 收录本仓库，并在该站展示插件信息。
+
 ## License
 
 [MIT](./LICENSE)
