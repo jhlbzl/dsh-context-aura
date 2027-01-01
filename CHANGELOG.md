@@ -2,6 +2,11 @@
 
 All notable changes to `dsh-context-aura` are documented in this file.
 
+## [0.4.1] - 2027-01-01
+
+### Fixed
+- Corrected npm package repository metadata to `jhlbzl/dsh-context-aura` so plugin catalogs and npm-based detection associate the package with the renamed repository.
+
 ## [0.4.0] - 2026-12-25
 
 ### Added
