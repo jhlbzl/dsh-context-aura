@@ -1,5 +1,7 @@
 # DSH Context Aura（上下文光晕）
 
+[![GitHub stars](https://img.shields.io/github/stars/jhlbzl/dsh-context-aura?style=social)](https://github.com/jhlbzl/dsh-context-aura)
+
 > [English README](./README_EN.md) · [更新日志](./CHANGELOG.md) · [发布与上架指南](./docs/PUBLISHING.md)
 
 **DSH Context Aura（`dsh-context-aura`）** 是面向 [DeepSeek Harness (DSH)](https://github.com/deepseek-ai) 的独立上下文感知式输入框视觉插件。
@@ -122,6 +124,17 @@ npm run verify      # 一次性运行 typecheck + test + build + lab:build
 ## 收录声明
 
 本项目授权 [DSH Plugin](https://dsh-plugin.org/) 收录本仓库，并在该站展示插件信息。
+
+## 支持作者
+
+本插件由个人在课余时间维护，完全免费开源。如果它确实让你的 DSH 体验更顺手，欢迎给仓库点一个免费的 ⭐ **Star**；也欢迎自愿请作者喝杯咖啡支持后续维护：
+
+<details>
+<summary>☕ 展开微信赞赏码（请作者喝杯咖啡）</summary>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/jhlbzl/dsh-context-aura/main/assets/sponsor.png" alt="微信赞赏码" width="220" />
+</p>
+</details>
 
 ## License
 

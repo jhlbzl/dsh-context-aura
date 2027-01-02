@@ -2,6 +2,11 @@
 
 All notable changes to `dsh-context-aura` are documented in this file.
 
+## [0.4.2] - 2027-01-02
+
+### Added
+- Subtle GitHub Star and collapsible optional support footer in Settings and READMEs.
+
 ## [0.4.1] - 2027-01-01
 
 ### Fixed

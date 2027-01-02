@@ -30,6 +30,9 @@ import { Slider, Switch } from './controls.tsx'
 import { DebugPanel } from './DebugPanel.tsx'
 import { EffectPreview, type Translate } from './EffectPreview.tsx'
 import { ThemeThumbnail } from './ThemeThumbnail.tsx'
+import { SPONSOR_QR_DATA_URI } from './sponsor-qr.ts'
+
+const REPO_URL = 'https://github.com/jhlbzl/dsh-context-aura'
 
 export interface ConfigPageFormLike {
   readonly state: ConfigFormSnapshotLike
@@ -140,6 +143,7 @@ export function SettingsPanel(props: SettingsPanelProps) {
   const [colorText, setColorText] = useState(() => saved.color)
   const [advancedOpen, setAdvancedOpen] = useState(false)
   const [ioOpen, setIoOpen] = useState(false)
+  const [showQr, setShowQr] = useState(false)
   const [ioText, setIoText] = useState('')
   const [ioFeedback, setIoFeedback] = useState<{ kind: 'ok' | 'error'; text: string } | null>(null)
   const lastSyncedKey = useRef<string | null>(null)
@@ -727,6 +731,31 @@ export function SettingsPanel(props: SettingsPanelProps) {
           </button>
         </div>
       </footer>
+
+      <div className="dsh-aura-support-footer">
+        <span>{t('support.note')}</span>
+        <span className="dsh-aura-support-links">
+          <a className="dsh-aura-support-link" href={REPO_URL} target="_blank" rel="noreferrer">
+            {t('support.star')}
+          </a>
+          <button
+            type="button"
+            className="dsh-aura-support-link"
+            aria-expanded={showQr}
+            onClick={() => setShowQr(v => !v)}
+          >
+            {t(showQr ? 'support.hide' : 'support.coffee')}
+          </button>
+        </span>
+      </div>
+
+      {showQr && (
+        <div className="dsh-aura-sponsor-box">
+          <img className="dsh-aura-sponsor-img" src={SPONSOR_QR_DATA_URI} alt={t('support.coffee')} />
+          <p className="dsh-aura-sponsor-cap">{t('support.caption')}</p>
+        </div>
+      )}
+
       <span className="dsh-aura-sr-only" aria-hidden="true" data-aura-synced-enabled={String(syncedConfig.enabled)} />
     </div>
   )

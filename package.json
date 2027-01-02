@@ -1,6 +1,6 @@
 {
   "name": "dsh-context-aura",
-  "version": "0.4.1",
+  "version": "0.4.2",
   "description": "A data-driven context aura for the DeepSeek Harness chat composer.",
   "author": "jhlbzl",
   "license": "MIT",

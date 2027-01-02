@@ -1,5 +1,7 @@
 # DSH Context Aura
 
+[![GitHub stars](https://img.shields.io/github/stars/jhlbzl/dsh-context-aura?style=social)](https://github.com/jhlbzl/dsh-context-aura)
+
 > [中文文档](./README.md) · [Changelog](./CHANGELOG.md) · [Publishing Guide](./docs/PUBLISHING.md)
 
 **DSH Context Aura (`dsh-context-aura`)** is a non-invasive, context-aware visual plugin for **DeepSeek Harness (DSH)**.
@@ -55,6 +57,17 @@ Explore all 4 themes, 7-stage occupancy progressions (`0%–100%`), 3 presets, a
 npm run lab
 # Open http://127.0.0.1:4173
 ```
+
+## Support
+
+Maintained in spare time as a free, open-source project. If this plugin makes DSH more enjoyable, a free ⭐ **Star** on GitHub is always appreciated—or you can optionally buy me a coffee:
+
+<details>
+<summary>☕ WeChat Appreciation Code (Optional)</summary>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/jhlbzl/dsh-context-aura/main/assets/sponsor.png" alt="WeChat Appreciation Code" width="220" />
+</p>
+</details>
 
 ## License
 

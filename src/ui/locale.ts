@@ -3,7 +3,7 @@ export const LOCALE_NAMESPACE = 'contextAura'
 export const ZH_DICTIONARY: Readonly<Record<string, string>> = {
   title: '上下文光晕',
   subtitle: '将真实会话上下文占用转化为输入框四周的自然视觉感知，中心文字与原生操作始终清晰。',
-  version: 'v0.4.0',
+  version: 'v0.4.2',
   summary: '上下文感知式输入框视觉插件',
   'section.debug': '上下文诊断与隔离模拟台',
   'section.advanced': '高级设置',
@@ -153,12 +153,17 @@ export const ZH_DICTIONARY: Readonly<Record<string, string>> = {
   'debug.sim.drop85to25': '模拟压缩 85% → 25%',
   'debug.sim.returnReal': '恢复真实模式',
   'debug.sim.isolationNote': '隔离保障：模拟数据仅覆写渲染层目标值，绝不写入或污染真实会话状态与 Token 数据。',
+  'support.note': '个人课余维护 · 免费开源',
+  'support.star': '⭐ GitHub 点个 Star',
+  'support.coffee': '☕ 请喝杯咖啡',
+  'support.hide': '收起赞赏码',
+  'support.caption': '如果这个插件让你的 DSH 体验更顺手，欢迎点个免费的 Star 或自愿请作者喝杯咖啡（微信扫一扫）',
 }
 
 export const EN_DICTIONARY: Readonly<Record<string, string>> = {
   title: 'Context Aura',
   subtitle: 'Turn real session context occupancy into refined edge textures around the native composer while keeping text crystal clear.',
-  version: 'v0.4.0',
+  version: 'v0.4.2',
   summary: 'Context-aware composer aura plugin',
   'section.debug': 'Context Diagnostics & Isolated Simulation',
   'section.advanced': 'Advanced settings',
@@ -308,4 +313,9 @@ export const EN_DICTIONARY: Readonly<Record<string, string>> = {
   'debug.sim.drop85to25': 'Simulate Compaction 85% → 25%',
   'debug.sim.returnReal': 'Return to Real Mode',
   'debug.sim.isolationNote': 'Isolation guarantee: simulation overrides only the visual target and never mutates real session telemetry.',
+  'support.note': 'Student-maintained · Free & Open Source',
+  'support.star': '⭐ Star on GitHub',
+  'support.coffee': '☕ Buy me a coffee',
+  'support.hide': 'Hide QR',
+  'support.caption': 'If this plugin makes DSH more enjoyable, a free GitHub Star or a coffee is warmly appreciated (WeChat).',
 }
